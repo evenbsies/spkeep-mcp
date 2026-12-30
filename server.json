@@ -1,0 +1,21 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "description": "Search X Spaces and get X video and image download links. Free, no login or API key.",
+  "name": "io.github.evenbsies/spkeep-mcp",
+  "packages": [
+    {
+      "identifier": "spkeep-mcp",
+      "registryType": "pypi",
+      "transport": {
+        "type": "stdio"
+      },
+      "version": "0.1.0"
+    }
+  ],
+  "repository": {
+    "source": "github",
+    "url": "https://github.com/evenbsies/spkeep-mcp"
+  },
+  "title": "spkeep X Spaces, Video & Image Downloads",
+  "version": "0.1.0"
+}
